@@ -1,0 +1,280 @@
+{
+  "pdf:engineering_runbook_api_c0_7c78b78b1a9666f9": {
+    "chunk_id": "pdf:engineering_runbook_api_c0_7c78b78b1a9666f9",
+    "text": "API Platform Runbook API Platform Runbook — Acme Corp Production API cluster runs on Kubernetes with three availability zones. Standard deployment window is Tuesday 02:00–04:00 UTC with rollback SLA of 15 minutes. Incident P1 requires immediate paging of on-call SRE. Common causes include certificate expiry, upstream payment gateway timeouts, and Redis memory pressure. Monitoring dashboards: Grafana board API-PROD-01 tracks latency p95, error rate, and saturation.",
+    "metadata": {
+      "source_id": "pdf:engineering_runbook_api",
+      "source_type": "documents",
+      "title": "API Platform Runbook",
+      "department": "engineering",
+      "clearance": "confidential",
+      "file_path": "C:\\Users\\HWB2KOR\\Desktop\\accm\\enterprise-rag-intelligence\\data\\documents\\pdfs\\engineering_runbook_api.pdf",
+      "page": null,
+      "row_id": null,
+      "extra": {
+        "doc_type": "pdf"
+      }
+    }
+  },
+  "pdf:finance_quarterly_memo_q1_c0_ebe7a6939448e6c3": {
+    "chunk_id": "pdf:finance_quarterly_memo_q1_c0_ebe7a6939448e6c3",
+    "text": "Q1 Financial Memo Q1 2025 Financial Memo — Confidential Revenue reached $42.7M (+8% YoY). Operating expenses were $31.2M driven by cloud infrastructure. EBITDA margin improved to 18.4%. Capital expenditure for data center expansion was $2.1M. Forecast for Q2 revenue: $44–46M assuming stable enterprise renewal rates.",
+    "metadata": {
+      "source_id": "pdf:finance_quarterly_memo_q1",
+      "source_type": "documents",
+      "title": "Q1 Financial Memo",
+      "department": "finance",
+      "clearance": "confidential",
+      "file_path": "C:\\Users\\HWB2KOR\\Desktop\\accm\\enterprise-rag-intelligence\\data\\documents\\pdfs\\finance_quarterly_memo_q1.pdf",
+      "page": null,
+      "row_id": null,
+      "extra": {
+        "doc_type": "pdf"
+      }
+    }
+  },
+  "pdf:hr_employee_handbook_2025_c0_c4dbee7c414aaef2": {
+    "chunk_id": "pdf:hr_employee_handbook_2025_c0_c4dbee7c414aaef2",
+    "text": "Employee Handbook 2025 Employee Handbook 2025 Annual leave entitlement is 22 days for full-time employees, pro-rated for part-time staff. Remote work policy allows up to 3 days per week with manager approval. Performance reviews occur in Q1 and Q3. Bonus pool is tied to company EBITDA targets.",
+    "metadata": {
+      "source_id": "pdf:hr_employee_handbook_2025",
+      "source_type": "documents",
+      "title": "Employee Handbook 2025",
+      "department": "hr",
+      "clearance": "internal",
+      "file_path": "C:\\Users\\HWB2KOR\\Desktop\\accm\\enterprise-rag-intelligence\\data\\documents\\pdfs\\hr_employee_handbook_2025.pdf",
+      "page": null,
+      "row_id": null,
+      "extra": {
+        "doc_type": "pdf"
+      }
+    }
+  },
+  "pdf:public_product_overview_c0_045c9c7580e878ff": {
+    "chunk_id": "pdf:public_product_overview_c0_045c9c7580e878ff",
+    "text": "Product Overview Acme Enterprise Suite — Public Overview Our platform offers document intelligence, workflow automation, and compliance tooling. Customers include Fortune 500 firms in healthcare, finance, and manufacturing.",
+    "metadata": {
+      "source_id": "pdf:public_product_overview",
+      "source_type": "documents",
+      "title": "Product Overview",
+      "department": "public",
+      "clearance": "public",
+      "file_path": "C:\\Users\\HWB2KOR\\Desktop\\accm\\enterprise-rag-intelligence\\data\\documents\\pdfs\\public_product_overview.pdf",
+      "page": null,
+      "row_id": null,
+      "extra": {
+        "doc_type": "pdf"
+      }
+    }
+  },
+  "csv:employees:row0_c0_ecd6fd4ba5c7871c": {
+    "chunk_id": "csv:employees:row0_c0_ecd6fd4ba5c7871c",
+    "text": "employee_id: E1001; name: Priya Shah; department: engineering; role: Staff Engineer; salary_band: L5; start_date: 2019-03-12",
+    "metadata": {
+      "source_id": "csv:employees:row0",
+      "source_type": "structured",
+      "title": "Employee Directory",
+      "department": "hr",
+      "clearance": "confidential",
+      "file_path": "C:\\Users\\HWB2KOR\\Desktop\\accm\\enterprise-rag-intelligence\\data\\structured\\employees.csv",
+      "page": null,
+      "row_id": null,
+      "extra": {
+        "row_id": "0",
+        "table": "employees"
+      }
+    }
+  },
+  "csv:employees:row1_c0_9211f52246247bb8": {
+    "chunk_id": "csv:employees:row1_c0_9211f52246247bb8",
+    "text": "employee_id: E1002; name: James Chen; department: finance; role: FP&A Manager; salary_band: L4; start_date: 2020-07-01",
+    "metadata": {
+      "source_id": "csv:employees:row1",
+      "source_type": "structured",
+      "title": "Employee Directory",
+      "department": "hr",
+      "clearance": "confidential",
+      "file_path": "C:\\Users\\HWB2KOR\\Desktop\\accm\\enterprise-rag-intelligence\\data\\structured\\employees.csv",
+      "page": null,
+      "row_id": null,
+      "extra": {
+        "row_id": "1",
+        "table": "employees"
+      }
+    }
+  },
+  "csv:employees:row2_c0_3b289b9047d940b4": {
+    "chunk_id": "csv:employees:row2_c0_3b289b9047d940b4",
+    "text": "employee_id: E1003; name: Maria Lopez; department: hr; role: HR Business Partner; salary_band: L4; start_date: 2018-11-20",
+    "metadata": {
+      "source_id": "csv:employees:row2",
+      "source_type": "structured",
+      "title": "Employee Directory",
+      "department": "hr",
+      "clearance": "confidential",
+      "file_path": "C:\\Users\\HWB2KOR\\Desktop\\accm\\enterprise-rag-intelligence\\data\\structured\\employees.csv",
+      "page": null,
+      "row_id": null,
+      "extra": {
+        "row_id": "2",
+        "table": "employees"
+      }
+    }
+  },
+  "csv:employees:row3_c0_c1f2fe557dafabf7": {
+    "chunk_id": "csv:employees:row3_c0_c1f2fe557dafabf7",
+    "text": "employee_id: E1004; name: Sam Okonkwo; department: operations; role: SRE Lead; salary_band: L5; start_date: 2017-05-15",
+    "metadata": {
+      "source_id": "csv:employees:row3",
+      "source_type": "structured",
+      "title": "Employee Directory",
+      "department": "hr",
+      "clearance": "confidential",
+      "file_path": "C:\\Users\\HWB2KOR\\Desktop\\accm\\enterprise-rag-intelligence\\data\\structured\\employees.csv",
+      "page": null,
+      "row_id": null,
+      "extra": {
+        "row_id": "3",
+        "table": "employees"
+      }
+    }
+  },
+  "csv:quarterly_revenue:row0_c0_fd8d5130f2be97c2": {
+    "chunk_id": "csv:quarterly_revenue:row0_c0_fd8d5130f2be97c2",
+    "text": "quarter: 2024-Q4; revenue_musd: 39.5; opex_musd: 29.1; ebitda_margin_pct: 16.8",
+    "metadata": {
+      "source_id": "csv:quarterly_revenue:row0",
+      "source_type": "structured",
+      "title": "Quarterly Revenue",
+      "department": "finance",
+      "clearance": "confidential",
+      "file_path": "C:\\Users\\HWB2KOR\\Desktop\\accm\\enterprise-rag-intelligence\\data\\structured\\quarterly_revenue.csv",
+      "page": null,
+      "row_id": null,
+      "extra": {
+        "row_id": "0",
+        "table": "quarterly_revenue"
+      }
+    }
+  },
+  "csv:quarterly_revenue:row1_c0_6a9e4ce700c34f87": {
+    "chunk_id": "csv:quarterly_revenue:row1_c0_6a9e4ce700c34f87",
+    "text": "quarter: 2025-Q1; revenue_musd: 42.7; opex_musd: 31.2; ebitda_margin_pct: 18.4",
+    "metadata": {
+      "source_id": "csv:quarterly_revenue:row1",
+      "source_type": "structured",
+      "title": "Quarterly Revenue",
+      "department": "finance",
+      "clearance": "confidential",
+      "file_path": "C:\\Users\\HWB2KOR\\Desktop\\accm\\enterprise-rag-intelligence\\data\\structured\\quarterly_revenue.csv",
+      "page": null,
+      "row_id": null,
+      "extra": {
+        "row_id": "1",
+        "table": "quarterly_revenue"
+      }
+    }
+  },
+  "log:security_audit:AUD-9001_c0_cec3d36d5b89c0dd": {
+    "chunk_id": "log:security_audit:AUD-9001_c0_cec3d36d5b89c0dd",
+    "text": "{\"event_id\": \"AUD-9001\", \"timestamp\": \"2025-05-10T14:22:11Z\", \"severity\": \"WARNING\", \"service\": \"auth-gateway\", \"message\": \"Multiple failed login attempts for service account deploy-bot\", \"actor\": \"deploy-bot\", \"ip\": \"10.44.2.18\"}",
+    "metadata": {
+      "source_id": "log:security_audit:AUD-9001",
+      "source_type": "logs",
+      "title": "Security Audit Trail",
+      "department": "operations",
+      "clearance": "confidential",
+      "file_path": "C:\\Users\\HWB2KOR\\Desktop\\accm\\enterprise-rag-intelligence\\data\\logs\\security_audit.json",
+      "page": null,
+      "row_id": null,
+      "extra": {
+        "event_id": "AUD-9001"
+      }
+    }
+  },
+  "log:security_audit:AUD-9002_c0_54e6c94cf97e4fec": {
+    "chunk_id": "log:security_audit:AUD-9002_c0_54e6c94cf97e4fec",
+    "text": "{\"event_id\": \"AUD-9002\", \"timestamp\": \"2025-05-11T03:05:44Z\", \"severity\": \"CRITICAL\", \"service\": \"api-gateway\", \"message\": \"P1 outage: upstream latency exceeded 5s threshold for /v2/payments\", \"actor\": \"system\", \"ip\": \"internal\"}",
+    "metadata": {
+      "source_id": "log:security_audit:AUD-9002",
+      "source_type": "logs",
+      "title": "Security Audit Trail",
+      "department": "operations",
+      "clearance": "confidential",
+      "file_path": "C:\\Users\\HWB2KOR\\Desktop\\accm\\enterprise-rag-intelligence\\data\\logs\\security_audit.json",
+      "page": null,
+      "row_id": null,
+      "extra": {
+        "event_id": "AUD-9002"
+      }
+    }
+  },
+  "log:security_audit:AUD-9003_c0_576f467093cb0d21": {
+    "chunk_id": "log:security_audit:AUD-9003_c0_576f467093cb0d21",
+    "text": "{\"event_id\": \"AUD-9003\", \"timestamp\": \"2025-05-12T09:15:02Z\", \"severity\": \"INFO\", \"service\": \"rbac-audit\", \"message\": \"User u_guest denied access to finance_quarterly_memo_q1.pdf\", \"actor\": \"u_guest\", \"ip\": \"203.0.113.45\"}",
+    "metadata": {
+      "source_id": "log:security_audit:AUD-9003",
+      "source_type": "logs",
+      "title": "Security Audit Trail",
+      "department": "operations",
+      "clearance": "confidential",
+      "file_path": "C:\\Users\\HWB2KOR\\Desktop\\accm\\enterprise-rag-intelligence\\data\\logs\\security_audit.json",
+      "page": null,
+      "row_id": null,
+      "extra": {
+        "event_id": "AUD-9003"
+      }
+    }
+  },
+  "compliance:regulatory_controls:SOX-CTRL-014_c0_22111e176a029bae": {
+    "chunk_id": "compliance:regulatory_controls:SOX-CTRL-014_c0_22111e176a029bae",
+    "text": "Regulation: SOX; Control: AC-014; Status: compliant; Summary: Segregation of duties enforced for financial reporting systems.; Owner: Elena Vogt; Last review: 2025-04-01",
+    "metadata": {
+      "source_id": "compliance:regulatory_controls:SOX-CTRL-014",
+      "source_type": "compliance",
+      "title": "Regulatory Controls Register",
+      "department": "compliance",
+      "clearance": "restricted",
+      "file_path": "C:\\Users\\HWB2KOR\\Desktop\\accm\\enterprise-rag-intelligence\\data\\compliance\\regulatory_controls.json",
+      "page": null,
+      "row_id": null,
+      "extra": {
+        "record_id": "SOX-CTRL-014"
+      }
+    }
+  },
+  "compliance:regulatory_controls:GDPR-DSR-022_c0_aa3c903b5637f427": {
+    "chunk_id": "compliance:regulatory_controls:GDPR-DSR-022_c0_aa3c903b5637f427",
+    "text": "Regulation: GDPR; Control: DSR-022; Status: in_remediation; Summary: Data subject export automation pending for legacy CRM shard.; Owner: Legal Ops; Last review: 2025-05-01",
+    "metadata": {
+      "source_id": "compliance:regulatory_controls:GDPR-DSR-022",
+      "source_type": "compliance",
+      "title": "Regulatory Controls Register",
+      "department": "compliance",
+      "clearance": "restricted",
+      "file_path": "C:\\Users\\HWB2KOR\\Desktop\\accm\\enterprise-rag-intelligence\\data\\compliance\\regulatory_controls.json",
+      "page": null,
+      "row_id": null,
+      "extra": {
+        "record_id": "GDPR-DSR-022"
+      }
+    }
+  },
+  "compliance:regulatory_controls.meta:unknown_c0_d66e865e8d1c0c35": {
+    "chunk_id": "compliance:regulatory_controls.meta:unknown_c0_d66e865e8d1c0c35",
+    "text": "Regulation: None; Control: None; Status: None; Summary: None; Owner: None; Last review: None",
+    "metadata": {
+      "source_id": "compliance:regulatory_controls.meta:unknown",
+      "source_type": "compliance",
+      "title": "Regulatory Controls.Meta",
+      "department": "compliance",
+      "clearance": "restricted",
+      "file_path": "C:\\Users\\HWB2KOR\\Desktop\\accm\\enterprise-rag-intelligence\\data\\compliance\\regulatory_controls.meta.json",
+      "page": null,
+      "row_id": null,
+      "extra": {
+        "record_id": "unknown"
+      }
+    }
+  }
+}

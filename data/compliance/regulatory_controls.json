@@ -1,0 +1,20 @@
+[
+  {
+    "record_id": "SOX-CTRL-014",
+    "regulation": "SOX",
+    "control_id": "AC-014",
+    "status": "compliant",
+    "summary": "Segregation of duties enforced for financial reporting systems.",
+    "owner": "Elena Vogt",
+    "last_review": "2025-04-01"
+  },
+  {
+    "record_id": "GDPR-DSR-022",
+    "regulation": "GDPR",
+    "control_id": "DSR-022",
+    "status": "in_remediation",
+    "summary": "Data subject export automation pending for legacy CRM shard.",
+    "owner": "Legal Ops",
+    "last_review": "2025-05-01"
+  }
+]

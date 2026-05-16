@@ -1,0 +1,53 @@
+{
+  "roles": {
+    "admin": {
+      "clearance": "top_secret",
+      "departments": ["*"],
+      "sources": ["documents", "structured", "logs", "compliance"]
+    },
+    "engineering": {
+      "clearance": "confidential",
+      "departments": ["engineering", "operations"],
+      "sources": ["documents", "structured", "logs"]
+    },
+    "finance": {
+      "clearance": "confidential",
+      "departments": ["finance"],
+      "sources": ["documents", "structured"]
+    },
+    "hr": {
+      "clearance": "internal",
+      "departments": ["hr"],
+      "sources": ["documents", "structured"]
+    },
+    "compliance": {
+      "clearance": "restricted",
+      "departments": ["compliance", "legal"],
+      "sources": ["documents", "compliance", "logs"]
+    },
+    "operations": {
+      "clearance": "internal",
+      "departments": ["operations"],
+      "sources": ["structured", "logs"]
+    },
+    "guest": {
+      "clearance": "public",
+      "departments": ["public"],
+      "sources": ["documents"]
+    }
+  },
+  "clearance_hierarchy": ["public", "internal", "confidential", "restricted", "top_secret"],
+  "resource_tags": {
+    "clearance_levels": ["public", "internal", "confidential", "restricted", "top_secret"],
+    "departments": [
+      "engineering",
+      "finance",
+      "hr",
+      "compliance",
+      "legal",
+      "operations",
+      "public"
+    ],
+    "source_types": ["documents", "structured", "logs", "compliance"]
+  }
+}

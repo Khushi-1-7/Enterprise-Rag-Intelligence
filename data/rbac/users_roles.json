@@ -1,0 +1,11 @@
+{
+  "users": [
+    {"user_id": "u_admin", "name": "Alex Morgan", "role": "admin", "department": "operations"},
+    {"user_id": "u_eng_01", "name": "Priya Shah", "role": "engineering", "department": "engineering"},
+    {"user_id": "u_fin_01", "name": "James Chen", "role": "finance", "department": "finance"},
+    {"user_id": "u_hr_01", "name": "Maria Lopez", "role": "hr", "department": "hr"},
+    {"user_id": "u_comp_01", "name": "Elena Vogt", "role": "compliance", "department": "compliance"},
+    {"user_id": "u_ops_01", "name": "Sam Okonkwo", "role": "operations", "department": "operations"},
+    {"user_id": "u_guest", "name": "Visitor Account", "role": "guest", "department": "public"}
+  ]
+}

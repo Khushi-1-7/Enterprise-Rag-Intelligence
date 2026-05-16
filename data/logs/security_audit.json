@@ -1,0 +1,29 @@
+[
+  {
+    "event_id": "AUD-9001",
+    "timestamp": "2025-05-10T14:22:11Z",
+    "severity": "WARNING",
+    "service": "auth-gateway",
+    "message": "Multiple failed login attempts for service account deploy-bot",
+    "actor": "deploy-bot",
+    "ip": "10.44.2.18"
+  },
+  {
+    "event_id": "AUD-9002",
+    "timestamp": "2025-05-11T03:05:44Z",
+    "severity": "CRITICAL",
+    "service": "api-gateway",
+    "message": "P1 outage: upstream latency exceeded 5s threshold for /v2/payments",
+    "actor": "system",
+    "ip": "internal"
+  },
+  {
+    "event_id": "AUD-9003",
+    "timestamp": "2025-05-12T09:15:02Z",
+    "severity": "INFO",
+    "service": "rbac-audit",
+    "message": "User u_guest denied access to finance_quarterly_memo_q1.pdf",
+    "actor": "u_guest",
+    "ip": "203.0.113.45"
+  }
+]

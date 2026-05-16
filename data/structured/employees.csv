@@ -1,0 +1,5 @@
+employee_id,name,department,role,salary_band,start_date
+E1001,Priya Shah,engineering,Staff Engineer,L5,2019-03-12
+E1002,James Chen,finance,FP&A Manager,L4,2020-07-01
+E1003,Maria Lopez,hr,HR Business Partner,L4,2018-11-20
+E1004,Sam Okonkwo,operations,SRE Lead,L5,2017-05-15
